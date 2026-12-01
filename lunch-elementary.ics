@@ -7,4 +7,247 @@ X-WR-CALNAME:Elementary Lunch
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:2026-12-01-elementary@school-lunch-board
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Tator Tot Casserole\, Steamed Corn\, Bread & Butter
+DESCRIPTION:Tator Tot Casserole\nSteamed Corn\nBread & Butter\n\nFrom the s
+ chool's published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-02-elementary@school-lunch-board
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Chicken Alfredo\, Pasta\, Garlic Knot
+DESCRIPTION:Chicken Alfredo\nPasta\nGarlic Knot\n\nFrom the school's publis
+ hed menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-elementary@school-lunch-board
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Hot Dog\, On a Bun\, Baked Beans\, Sun Chips
+DESCRIPTION:Hot Dog\nOn a Bun\nBaked Beans\nSun Chips\n\nFrom the school's 
+ published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-elementary@school-lunch-board
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Walking Tacos\, Taco Meat\, Shredded Lettuce/Cheese\, Doritos\, Sal
+ sa & Sour Cream
+DESCRIPTION:Walking Tacos\nTaco Meat\nShredded Lettuce/Cheese\nDoritos\nSal
+ sa & Sour Cream\n\nFrom the school's published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-elementary@school-lunch-board
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Mandarin Orange Chicken\, Fried Rice w/Vegetables\, Egg Roll\, Fort
+ une Cookie
+DESCRIPTION:Mandarin Orange Chicken\nFried Rice w/Vegetables\nEgg Roll\nFor
+ tune Cookie\n\nFrom the school's published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08-elementary@school-lunch-board
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Mini Corndogs\, Baked Beans\, Side Kick Juices
+DESCRIPTION:Mini Corndogs\nBaked Beans\nSide Kick Juices\n\nFrom the school
+ 's published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-elementary@school-lunch-board
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Meatballs with Gravy\, Mashed Potatoes\, Bread & Butter
+DESCRIPTION:Meatballs with Gravy\nMashed Potatoes\nBread & Butter\n\nFrom t
+ he school's published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-elementary@school-lunch-board
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Mini Cheesy Italian Bread Pull Aparts\, Steamed Peas\, Marinara Sau
+ ce
+DESCRIPTION:Mini Cheesy Italian Bread Pull Aparts\nSteamed Peas\nMarinara S
+ auce\n\nFrom the school's published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-elementary@school-lunch-board
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Turkey\, Ham & Cheese\, On a Sub Bun\, Baked Chips\, Scooby Doo Cho
+ colate Graham Crackers
+DESCRIPTION:Turkey\, Ham & Cheese\nOn a Sub Bun\nBaked Chips\nScooby Doo Ch
+ ocolate Graham Crackers\n\nFrom the school's published menu\; subject to c
+ hange.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-elementary@school-lunch-board
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Pancakes\, Sausage Patty\, Tri Tator Hashbrowns
+DESCRIPTION:Pancakes\nSausage Patty\nTri Tator Hashbrowns\n\nFrom the schoo
+ l's published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-elementary@school-lunch-board
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Quesadilla\, Cheesy Rice\, Refried Beans\, Salsa & Sour Cream
+DESCRIPTION:Quesadilla\nCheesy Rice\nRefried Beans\nSalsa & Sour Cream\n\nF
+ rom the school's published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-elementary@school-lunch-board
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Hot Sliced Ham\, Mashed Potatoes w/Gravy\, California Blend w/Chees
+ e\, Dinner Roll & Butter\, Dessert
+DESCRIPTION:Hot Sliced Ham\nMashed Potatoes w/Gravy\nCalifornia Blend w/Che
+ ese\nDinner Roll & Butter\nDessert\n\nFrom the school's published menu\; s
+ ubject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-elementary@school-lunch-board
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Sloppy Joe (BBQ)\, On a Bun\, Smilie Potatoes
+DESCRIPTION:Sloppy Joe (BBQ)\nOn a Bun\nSmilie Potatoes\n\nFrom the school'
+ s published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-elementary@school-lunch-board
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Breaded Cheese Ravioli\, Steamed Broccoli w/ Cheese Sauce\, Marinar
+ a Sauce
+DESCRIPTION:Breaded Cheese Ravioli\nSteamed Broccoli w/ Cheese Sauce\nMarin
+ ara Sauce\n\nFrom the school's published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-elementary@school-lunch-board
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Chicken Patty\, On a Bun\, Assorted Chips\, Side Kick Holiday Juice
+ s
+DESCRIPTION:Chicken Patty\nOn a Bun\nAssorted Chips\nSide Kick Holiday Juic
+ es\n\nFrom the school's published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-elementary@school-lunch-board
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Crispitos\, Tortilla Chips\, Refried Beans\, Salsa & Sour Cream
+DESCRIPTION:Crispitos\nTortilla Chips\nRefried Beans\nSalsa & Sour Cream\n\
+ nFrom the school's published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-elementary@school-lunch-board
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Personal Pan Pizza\, Steamed Corn\, Mini Chocolate Chip Cookies\, J
+ onnypops
+DESCRIPTION:Personal Pan Pizza\nSteamed Corn\nMini Chocolate Chip Cookies\n
+ Jonnypops\n\nFrom the school's published menu\; subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-elementary@school-lunch-board
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:No school
+DESCRIPTION:No school.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-elementary@school-lunch-board
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:No school
+DESCRIPTION:No school.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-elementary@school-lunch-board
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:No school
+DESCRIPTION:No school.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-elementary@school-lunch-board
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:No school
+DESCRIPTION:No school.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-elementary@school-lunch-board
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:No school
+DESCRIPTION:No school.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-elementary@school-lunch-board
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:No school
+DESCRIPTION:No school.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-elementary@school-lunch-board
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:No school
+DESCRIPTION:No school.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

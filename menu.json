@@ -3,12 +3,412 @@
   "elementary": {
    "name": "Lincoln Elementary",
    "label": "ACHM Elementary",
-   "days": {}
+   "days": {
+    "2026-12-01": {
+     "status": "OK",
+     "items": [
+      "Tator Tot Casserole",
+      "Steamed Corn",
+      "Bread & Butter"
+     ],
+     "alt": null
+    },
+    "2026-12-02": {
+     "status": "OK",
+     "items": [
+      "Chicken Alfredo",
+      "Pasta",
+      "Garlic Knot"
+     ],
+     "alt": null
+    },
+    "2026-12-03": {
+     "status": "OK",
+     "items": [
+      "Hot Dog",
+      "On a Bun",
+      "Baked Beans",
+      "Sun Chips"
+     ],
+     "alt": null
+    },
+    "2026-12-04": {
+     "status": "OK",
+     "items": [
+      "Walking Tacos",
+      "Taco Meat",
+      "Shredded Lettuce/Cheese",
+      "Doritos",
+      "Salsa & Sour Cream"
+     ],
+     "alt": null
+    },
+    "2026-12-07": {
+     "status": "OK",
+     "items": [
+      "Mandarin Orange Chicken",
+      "Fried Rice w/Vegetables",
+      "Egg Roll",
+      "Fortune Cookie"
+     ],
+     "alt": null
+    },
+    "2026-12-08": {
+     "status": "OK",
+     "items": [
+      "Mini Corndogs",
+      "Baked Beans",
+      "Side Kick Juices"
+     ],
+     "alt": null
+    },
+    "2026-12-09": {
+     "status": "OK",
+     "items": [
+      "Meatballs with Gravy",
+      "Mashed Potatoes",
+      "Bread & Butter"
+     ],
+     "alt": null
+    },
+    "2026-12-10": {
+     "status": "OK",
+     "items": [
+      "Mini Cheesy Italian Bread Pull Aparts",
+      "Steamed Peas",
+      "Marinara Sauce"
+     ],
+     "alt": null
+    },
+    "2026-12-11": {
+     "status": "OK",
+     "items": [
+      "Turkey, Ham & Cheese",
+      "On a Sub Bun",
+      "Baked Chips",
+      "Scooby Doo Chocolate Graham Crackers"
+     ],
+     "alt": null
+    },
+    "2026-12-14": {
+     "status": "OK",
+     "items": [
+      "Pancakes",
+      "Sausage Patty",
+      "Tri Tator Hashbrowns"
+     ],
+     "alt": null
+    },
+    "2026-12-15": {
+     "status": "OK",
+     "items": [
+      "Quesadilla",
+      "Cheesy Rice",
+      "Refried Beans",
+      "Salsa & Sour Cream"
+     ],
+     "alt": null
+    },
+    "2026-12-16": {
+     "status": "OK",
+     "items": [
+      "Hot Sliced Ham",
+      "Mashed Potatoes w/Gravy",
+      "California Blend w/Cheese",
+      "Dinner Roll & Butter",
+      "Dessert"
+     ],
+     "alt": null
+    },
+    "2026-12-17": {
+     "status": "OK",
+     "items": [
+      "Sloppy Joe (BBQ)",
+      "On a Bun",
+      "Smilie Potatoes"
+     ],
+     "alt": null
+    },
+    "2026-12-18": {
+     "status": "OK",
+     "items": [
+      "Breaded Cheese Ravioli",
+      "Steamed Broccoli w/ Cheese Sauce",
+      "Marinara Sauce"
+     ],
+     "alt": null
+    },
+    "2026-12-21": {
+     "status": "OK",
+     "items": [
+      "Chicken Patty",
+      "On a Bun",
+      "Assorted Chips",
+      "Side Kick Holiday Juices"
+     ],
+     "alt": null
+    },
+    "2026-12-22": {
+     "status": "OK",
+     "items": [
+      "Crispitos",
+      "Tortilla Chips",
+      "Refried Beans",
+      "Salsa & Sour Cream"
+     ],
+     "alt": null
+    },
+    "2026-12-23": {
+     "status": "OK",
+     "items": [
+      "Personal Pan Pizza",
+      "Steamed Corn",
+      "Mini Chocolate Chip Cookies",
+      "Jonnypops"
+     ],
+     "alt": null
+    },
+    "2026-12-24": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    },
+    "2026-12-25": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    },
+    "2026-12-28": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    },
+    "2026-12-29": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    },
+    "2026-12-30": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    },
+    "2026-12-31": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    },
+    "2027-01-01": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    }
+   }
   },
   "highschool": {
    "name": "Lincoln High School",
    "label": "ACHM High School",
-   "days": {}
+   "days": {
+    "2026-12-01": {
+     "status": "OK",
+     "items": [
+      "Tator Tot Casserole",
+      "Steamed Corn",
+      "Bread & Butter"
+     ],
+     "alt": null
+    },
+    "2026-12-02": {
+     "status": "OK",
+     "items": [
+      "Chicken Alfredo",
+      "Pasta",
+      "Garlic Knot"
+     ],
+     "alt": null
+    },
+    "2026-12-03": {
+     "status": "OK",
+     "items": [
+      "Hot Dog",
+      "On a Bun",
+      "Baked Beans",
+      "Sun Chips"
+     ],
+     "alt": null
+    },
+    "2026-12-04": {
+     "status": "OK",
+     "items": [
+      "Walking Tacos",
+      "Taco Meat",
+      "Shredded Lettuce/Cheese",
+      "Doritos",
+      "Salsa & Sour Cream"
+     ],
+     "alt": null
+    },
+    "2026-12-07": {
+     "status": "OK",
+     "items": [
+      "Mandarin Orange Chicken",
+      "Fried Rice w/Vegetables",
+      "Egg Roll",
+      "Fortune Cookie"
+     ],
+     "alt": null
+    },
+    "2026-12-08": {
+     "status": "OK",
+     "items": [
+      "Mini Corndogs",
+      "Baked Beans",
+      "Side Kick Juices"
+     ],
+     "alt": null
+    },
+    "2026-12-09": {
+     "status": "OK",
+     "items": [
+      "Meatballs with Gravy",
+      "Mashed Potatoes",
+      "Bread & Butter"
+     ],
+     "alt": null
+    },
+    "2026-12-10": {
+     "status": "OK",
+     "items": [
+      "Mini Cheesy Italian Bread Pull Aparts",
+      "Steamed Peas",
+      "Marinara Sauce"
+     ],
+     "alt": null
+    },
+    "2026-12-11": {
+     "status": "OK",
+     "items": [
+      "Turkey, Ham & Cheese",
+      "On a Sub Bun",
+      "Baked Chips",
+      "Scooby Doo Chocolate Graham Crackers"
+     ],
+     "alt": null
+    },
+    "2026-12-14": {
+     "status": "OK",
+     "items": [
+      "Pancakes",
+      "Sausage Patty",
+      "Tri Tator Hashbrowns"
+     ],
+     "alt": null
+    },
+    "2026-12-15": {
+     "status": "OK",
+     "items": [
+      "Quesadilla",
+      "Cheesy Rice",
+      "Refried Beans",
+      "Salsa & Sour Cream"
+     ],
+     "alt": null
+    },
+    "2026-12-16": {
+     "status": "OK",
+     "items": [
+      "Hot Sliced Ham",
+      "Mashed Potatoes w/Gravy",
+      "California Blend w/Cheese",
+      "Dinner Roll & Butter",
+      "Dessert"
+     ],
+     "alt": null
+    },
+    "2026-12-17": {
+     "status": "OK",
+     "items": [
+      "Sloppy Joe (BBQ)",
+      "On a Bun",
+      "Smilie Potatoes"
+     ],
+     "alt": null
+    },
+    "2026-12-18": {
+     "status": "OK",
+     "items": [
+      "Breaded Cheese Ravioli",
+      "Steamed Broccoli w/ Cheese Sauce",
+      "Marinara Sauce"
+     ],
+     "alt": null
+    },
+    "2026-12-21": {
+     "status": "OK",
+     "items": [
+      "Chicken Patty",
+      "On a Bun",
+      "Assorted Chips",
+      "Side Kick Holiday Juices"
+     ],
+     "alt": null
+    },
+    "2026-12-22": {
+     "status": "OK",
+     "items": [
+      "Crispitos",
+      "Tortilla Chips",
+      "Refried Beans",
+      "Salsa & Sour Cream"
+     ],
+     "alt": null
+    },
+    "2026-12-23": {
+     "status": "OK",
+     "items": [
+      "Personal Pan Pizza",
+      "Steamed Corn",
+      "Mini Chocolate Chip Cookies",
+      "Jonnypops"
+     ],
+     "alt": null
+    },
+    "2026-12-24": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    },
+    "2026-12-25": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    },
+    "2026-12-28": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    },
+    "2026-12-29": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    },
+    "2026-12-30": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    },
+    "2026-12-31": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    },
+    "2027-01-01": {
+     "status": "NO_SCHOOL",
+     "items": [],
+     "alt": null
+    }
+   }
   }
  }
 }
