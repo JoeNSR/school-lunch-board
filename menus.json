@@ -1,273 +1,549 @@
 {
- "_comment": "Hand-entered lunches, used when the school posts menu images instead of PDFs. Format: school -> 'YYYY-MM' -> day -> list of lines as they appear in that day's box (the 'Lunch' heading, then the items; a 'Pizza Line' or 'Sub Sandwich Line' heading may come first). A month listed here is used instead of the school's PDF. Nov 23-27 is Thanksgiving break (no school).",
- "elementary": {
-  "2026-11": {
-   "2": [
-    "Lunch",
-    "Hotdog",
-    "On a Bun",
-    "Baked Beans",
-    "Doritos"
-   ],
-   "3": [
-    "Lunch",
-    "Pepperoni Pizza",
-    "Steamed Corn",
-    "Scooby Doo Chocolate Crackers"
-   ],
-   "4": [
-    "Lunch",
-    "Breaded Cheese Ravioli",
-    "Steamed Broccoli w/Cheese",
-    "Marinara"
-   ],
-   "5": [
-    "Lunch",
-    "Mini Cheesy Italian Bread Pull Aparts",
-    "Steamed Peas",
-    "Marinara Sauce"
-   ],
-   "6": [
-    "Lunch",
-    "Chicken Patty",
-    "On a Bun",
-    "Sun Chips",
-    "Side Kick Juices"
-   ],
-   "9": [
-    "Lunch",
-    "Pancakes",
-    "Sausage Patties",
-    "Tri Tator Hashbrowns"
-   ],
-   "10": [
-    "Lunch",
-    "Quesadilla",
-    "Cheesy Rice",
-    "Refried Beans",
-    "Salsa & Sour Cream"
-   ],
-   "11": [
-    "Lunch",
-    "Spaghetti Meat Sauce",
-    "Pasta",
-    "Green Beans",
-    "Garlic Knots",
-    "Ice Cream"
-   ],
-   "12": [
-    "Lunch",
-    "Sloppy Joe (BBQ)",
-    "On a Bun",
-    "Smilie Potatoes"
-   ],
-   "13": [
-    "Lunch",
-    "Turkey & Cheese",
-    "On a Sub Bun",
-    "Baked Chips",
-    "Mini Chocolate Chip Cookies"
-   ],
-   "16": [
-    "Lunch",
-    "Popcorn Chicken",
-    "Soft Baked Pretzel",
-    "Cheddar Cheese Sauce"
-   ],
-   "17": [
-    "Lunch",
-    "Cheeseburgers",
-    "on a Bun",
-    "Crispy French Fries"
-   ],
-   "18": [
-    "Lunch",
-    "Sliced Turkey w/ Gravy",
-    "Mashed Potatoes",
-    "Bread Stuffing/Cranberries",
-    "Dinner Roll/Butter",
-    "Dessert"
-   ],
-   "19": [
-    "Lunch",
-    "Hot Ham & Cheese",
-    "On a Croissant",
-    "Baked Beans"
-   ],
-   "20": [
-    "Lunch",
-    "Lasagna",
-    "Steamed Green Beans",
-    "Garlic"
-   ],
-   "23": [
-    "NO SCHOOL"
-   ],
-   "24": [
-    "NO SCHOOL"
-   ],
-   "25": [
-    "NO SCHOOL"
-   ],
-   "26": [
-    "NO SCHOOL"
-   ],
-   "27": [
-    "NO SCHOOL"
-   ],
-   "30": [
-    "Lunch",
-    "Stuffed Crust Pizza",
-    "Garlic Knot",
-    "Marinara Sauce",
-    "Jonnypop"
-   ]
+  "_comment": "Hand-entered lunches, used when the school posts menu images instead of PDFs. Format: school -> 'YYYY-MM' -> day -> list of lines as they appear in that day's box (the 'Lunch' heading, then the items; a 'Pizza Line' or 'Sub Sandwich Line' heading may come first). A month listed here is used instead of the school's PDF. Nov 23-27 is Thanksgiving break and Dec 24-Jan 1 is winter break (no school).",
+  "elementary": {
+    "2026-11": {
+      "2": [
+        "Lunch",
+        "Hotdog",
+        "On a Bun",
+        "Baked Beans",
+        "Doritos"
+      ],
+      "3": [
+        "Lunch",
+        "Pepperoni Pizza",
+        "Steamed Corn",
+        "Scooby Doo Chocolate Crackers"
+      ],
+      "4": [
+        "Lunch",
+        "Breaded Cheese Ravioli",
+        "Steamed Broccoli w/Cheese",
+        "Marinara"
+      ],
+      "5": [
+        "Lunch",
+        "Mini Cheesy Italian Bread Pull Aparts",
+        "Steamed Peas",
+        "Marinara Sauce"
+      ],
+      "6": [
+        "Lunch",
+        "Chicken Patty",
+        "On a Bun",
+        "Sun Chips",
+        "Side Kick Juices"
+      ],
+      "9": [
+        "Lunch",
+        "Pancakes",
+        "Sausage Patties",
+        "Tri Tator Hashbrowns"
+      ],
+      "10": [
+        "Lunch",
+        "Quesadilla",
+        "Cheesy Rice",
+        "Refried Beans",
+        "Salsa & Sour Cream"
+      ],
+      "11": [
+        "Lunch",
+        "Spaghetti Meat Sauce",
+        "Pasta",
+        "Green Beans",
+        "Garlic Knots",
+        "Ice Cream"
+      ],
+      "12": [
+        "Lunch",
+        "Sloppy Joe (BBQ)",
+        "On a Bun",
+        "Smilie Potatoes"
+      ],
+      "13": [
+        "Lunch",
+        "Turkey & Cheese",
+        "On a Sub Bun",
+        "Baked Chips",
+        "Mini Chocolate Chip Cookies"
+      ],
+      "16": [
+        "Lunch",
+        "Popcorn Chicken",
+        "Soft Baked Pretzel",
+        "Cheddar Cheese Sauce"
+      ],
+      "17": [
+        "Lunch",
+        "Cheeseburgers",
+        "on a Bun",
+        "Crispy French Fries"
+      ],
+      "18": [
+        "Lunch",
+        "Sliced Turkey w/ Gravy",
+        "Mashed Potatoes",
+        "Bread Stuffing/Cranberries",
+        "Dinner Roll/Butter",
+        "Dessert"
+      ],
+      "19": [
+        "Lunch",
+        "Hot Ham & Cheese",
+        "On a Croissant",
+        "Baked Beans"
+      ],
+      "20": [
+        "Lunch",
+        "Lasagna",
+        "Steamed Green Beans",
+        "Garlic"
+      ],
+      "23": [
+        "NO SCHOOL"
+      ],
+      "24": [
+        "NO SCHOOL"
+      ],
+      "25": [
+        "NO SCHOOL"
+      ],
+      "26": [
+        "NO SCHOOL"
+      ],
+      "27": [
+        "NO SCHOOL"
+      ],
+      "30": [
+        "Lunch",
+        "Stuffed Crust Pizza",
+        "Garlic Knot",
+        "Marinara Sauce",
+        "Jonnypop"
+      ]
+    },
+    "2026-12": {
+      "1": [
+        "Lunch",
+        "Tator Tot Casserole",
+        "Steamed Corn",
+        "Bread & Butter"
+      ],
+      "2": [
+        "Lunch",
+        "Chicken Alfredo",
+        "Pasta",
+        "Garlic Knot"
+      ],
+      "3": [
+        "Lunch",
+        "Hot Dog",
+        "On a Bun",
+        "Baked Beans",
+        "Sun Chips"
+      ],
+      "4": [
+        "Lunch",
+        "Walking Tacos",
+        "Taco Meat",
+        "Shredded Lettuce/Cheese",
+        "Doritos",
+        "Salsa & Sour Cream"
+      ],
+      "7": [
+        "Lunch",
+        "Mandarin Orange Chicken",
+        "Fried Rice w/Vegetables",
+        "Egg Roll",
+        "Fortune Cookie"
+      ],
+      "8": [
+        "Lunch",
+        "Mini Corndogs",
+        "Baked Beans",
+        "Side Kick Juices"
+      ],
+      "9": [
+        "Lunch",
+        "Meatballs with Gravy",
+        "Mashed Potatoes",
+        "Bread & Butter"
+      ],
+      "10": [
+        "Lunch",
+        "Mini Cheesy Italian Bread Pull Aparts",
+        "Steamed Peas",
+        "Marinara Sauce"
+      ],
+      "11": [
+        "Lunch",
+        "Turkey, Ham & Cheese",
+        "On a Sub Bun",
+        "Baked Chips",
+        "Scooby Doo Chocolate Graham Crackers"
+      ],
+      "14": [
+        "Lunch",
+        "Pancakes",
+        "Sausage Patty",
+        "Tri Tator Hashbrowns"
+      ],
+      "15": [
+        "Lunch",
+        "Quesadilla",
+        "Cheesy Rice",
+        "Refried Beans",
+        "Salsa & Sour Cream"
+      ],
+      "16": [
+        "Lunch",
+        "Hot Sliced Ham",
+        "Mashed Potatoes w/Gravy",
+        "California Blend w/Cheese",
+        "Dinner Roll & Butter",
+        "Dessert"
+      ],
+      "17": [
+        "Lunch",
+        "Sloppy Joe (BBQ)",
+        "On a Bun",
+        "Smilie Potatoes"
+      ],
+      "18": [
+        "Lunch",
+        "Breaded Cheese Ravioli",
+        "Steamed Broccoli w/ Cheese Sauce",
+        "Marinara Sauce"
+      ],
+      "21": [
+        "Lunch",
+        "Chicken Patty",
+        "On a Bun",
+        "Assorted Chips",
+        "Side Kick Holiday Juices"
+      ],
+      "22": [
+        "Lunch",
+        "Crispitos",
+        "Tortilla Chips",
+        "Refried Beans",
+        "Salsa & Sour Cream"
+      ],
+      "23": [
+        "Lunch",
+        "Personal Pan Pizza",
+        "Steamed Corn",
+        "Mini Chocolate Chip Cookies",
+        "Jonnypops"
+      ],
+      "24": [
+        "NO SCHOOL"
+      ],
+      "25": [
+        "NO SCHOOL"
+      ],
+      "28": [
+        "NO SCHOOL"
+      ],
+      "29": [
+        "NO SCHOOL"
+      ],
+      "30": [
+        "NO SCHOOL"
+      ],
+      "31": [
+        "NO SCHOOL"
+      ]
+    },
+    "2027-01": {
+      "1": [
+        "NO SCHOOL"
+      ]
+    }
+  },
+  "highschool": {
+    "2026-11": {
+      "2": [
+        "Pizza Line",
+        "Lunch",
+        "Pancakes",
+        "Sausage Patties",
+        "Tri Tator Hashbrowns",
+        "Assorted Juice"
+      ],
+      "3": [
+        "Pizza Line",
+        "Lunch",
+        "Hotdog",
+        "On a Bun",
+        "Baked Beans",
+        "Doritos"
+      ],
+      "4": [
+        "Pizza Line",
+        "Lunch",
+        "Turkey with Gravy",
+        "Mashed Potatoes",
+        "Steamed Corn",
+        "Bread & Butter"
+      ],
+      "5": [
+        "Sub Sandwich Line",
+        "Lunch",
+        "Mostaccioli",
+        "Steamed Peas",
+        "Garlic Bread"
+      ],
+      "6": [
+        "Sub Sandwich Line",
+        "Lunch",
+        "Nachos",
+        "Taco Meat",
+        "Tortilla Chips",
+        "Cheddar Cheese Sauce",
+        "Salsa & Sour Cream"
+      ],
+      "9": [
+        "Pizza Line",
+        "Lunch",
+        "Chicken Patty",
+        "On a Bun",
+        "Steamed Corn",
+        "Sun Chips"
+      ],
+      "10": [
+        "Pizza Line",
+        "Lunch",
+        "Mini Corndogs",
+        "French Fries",
+        "Baked Beans",
+        "Side Kick Juice"
+      ],
+      "11": [
+        "Sub Sandwich Line",
+        "Lunch",
+        "Spaghetti Meat Sauce",
+        "Pasta",
+        "Green Beans",
+        "Garlic Knot",
+        "Ice Cream"
+      ],
+      "12": [
+        "Sub Sandwich Line",
+        "Lunch",
+        "Flour Tortilla Shell",
+        "Chicken Fajita Meat & Veggies",
+        "Salsa & Sour Cream",
+        "Shredded Lettuce & Cheese"
+      ],
+      "13": [
+        "Sub Sandwich Line",
+        "Lunch",
+        "Sloppy Joe (BBQ)",
+        "On a Bun",
+        "Potato Wedges",
+        "Steamed Peas"
+      ],
+      "16": [
+        "Pizza Line",
+        "Lunch",
+        "Crispitos w/Cheese",
+        "Spanish Rice",
+        "Refried Beans",
+        "Salsa & Sour Cream"
+      ],
+      "17": [
+        "Pizza Line",
+        "Lunch",
+        "Cheeseburgers",
+        "On a Bun",
+        "Crispy French Fries"
+      ],
+      "18": [
+        "Pizza Line",
+        "Lunch",
+        "Hot Ham & Cheese",
+        "On a Croissant",
+        "Cheddar Broccoli Soup",
+        "Crackers"
+      ],
+      "19": [
+        "Lunch",
+        "Sliced Turkey w/ Gravy",
+        "Mashed Potatoes",
+        "Bread Stuffing/Cranberries",
+        "Dinner Roll/Butter",
+        "Dessert"
+      ],
+      "20": [
+        "Pizza Line",
+        "Lunch",
+        "Chicken Strips",
+        "Macaroni & Cheese",
+        "Steamed Peas"
+      ],
+      "23": [
+        "NO SCHOOL"
+      ],
+      "24": [
+        "NO SCHOOL"
+      ],
+      "25": [
+        "NO SCHOOL"
+      ],
+      "26": [
+        "NO SCHOOL"
+      ],
+      "27": [
+        "NO SCHOOL"
+      ],
+      "30": [
+        "Pizza Line",
+        "Lunch",
+        "Breaded Chicken Parmesan",
+        "Penne Pasta",
+        "Steamed Carrots",
+        "Mini Garlic Toast"
+      ]
+    },
+    "2026-12": {
+      "1": [
+        "Lunch",
+        "Tator Tot Casserole",
+        "Steamed Corn",
+        "Bread & Butter"
+      ],
+      "2": [
+        "Lunch",
+        "Chicken Alfredo",
+        "Pasta",
+        "Garlic Knot"
+      ],
+      "3": [
+        "Lunch",
+        "Hot Dog",
+        "On a Bun",
+        "Baked Beans",
+        "Sun Chips"
+      ],
+      "4": [
+        "Lunch",
+        "Walking Tacos",
+        "Taco Meat",
+        "Shredded Lettuce/Cheese",
+        "Doritos",
+        "Salsa & Sour Cream"
+      ],
+      "7": [
+        "Lunch",
+        "Mandarin Orange Chicken",
+        "Fried Rice w/Vegetables",
+        "Egg Roll",
+        "Fortune Cookie"
+      ],
+      "8": [
+        "Lunch",
+        "Mini Corndogs",
+        "Baked Beans",
+        "Side Kick Juices"
+      ],
+      "9": [
+        "Lunch",
+        "Meatballs with Gravy",
+        "Mashed Potatoes",
+        "Bread & Butter"
+      ],
+      "10": [
+        "Lunch",
+        "Mini Cheesy Italian Bread Pull Aparts",
+        "Steamed Peas",
+        "Marinara Sauce"
+      ],
+      "11": [
+        "Lunch",
+        "Turkey, Ham & Cheese",
+        "On a Sub Bun",
+        "Baked Chips",
+        "Scooby Doo Chocolate Graham Crackers"
+      ],
+      "14": [
+        "Lunch",
+        "Pancakes",
+        "Sausage Patty",
+        "Tri Tator Hashbrowns"
+      ],
+      "15": [
+        "Lunch",
+        "Quesadilla",
+        "Cheesy Rice",
+        "Refried Beans",
+        "Salsa & Sour Cream"
+      ],
+      "16": [
+        "Lunch",
+        "Hot Sliced Ham",
+        "Mashed Potatoes w/Gravy",
+        "California Blend w/Cheese",
+        "Dinner Roll & Butter",
+        "Dessert"
+      ],
+      "17": [
+        "Lunch",
+        "Sloppy Joe (BBQ)",
+        "On a Bun",
+        "Smilie Potatoes"
+      ],
+      "18": [
+        "Lunch",
+        "Breaded Cheese Ravioli",
+        "Steamed Broccoli w/ Cheese Sauce",
+        "Marinara Sauce"
+      ],
+      "21": [
+        "Lunch",
+        "Chicken Patty",
+        "On a Bun",
+        "Assorted Chips",
+        "Side Kick Holiday Juices"
+      ],
+      "22": [
+        "Lunch",
+        "Crispitos",
+        "Tortilla Chips",
+        "Refried Beans",
+        "Salsa & Sour Cream"
+      ],
+      "23": [
+        "Lunch",
+        "Personal Pan Pizza",
+        "Steamed Corn",
+        "Mini Chocolate Chip Cookies",
+        "Jonnypops"
+      ],
+      "24": [
+        "NO SCHOOL"
+      ],
+      "25": [
+        "NO SCHOOL"
+      ],
+      "28": [
+        "NO SCHOOL"
+      ],
+      "29": [
+        "NO SCHOOL"
+      ],
+      "30": [
+        "NO SCHOOL"
+      ],
+      "31": [
+        "NO SCHOOL"
+      ]
+    },
+    "2027-01": {
+      "1": [
+        "NO SCHOOL"
+      ]
+    }
   }
- },
- "highschool": {
-  "2026-11": {
-   "2": [
-    "Pizza Line",
-    "Lunch",
-    "Pancakes",
-    "Sausage Patties",
-    "Tri Tator Hashbrowns",
-    "Assorted Juice"
-   ],
-   "3": [
-    "Pizza Line",
-    "Lunch",
-    "Hotdog",
-    "On a Bun",
-    "Baked Beans",
-    "Doritos"
-   ],
-   "4": [
-    "Pizza Line",
-    "Lunch",
-    "Turkey with Gravy",
-    "Mashed Potatoes",
-    "Steamed Corn",
-    "Bread & Butter"
-   ],
-   "5": [
-    "Sub Sandwich Line",
-    "Lunch",
-    "Mostaccioli",
-    "Steamed Peas",
-    "Garlic Bread"
-   ],
-   "6": [
-    "Sub Sandwich Line",
-    "Lunch",
-    "Nachos",
-    "Taco Meat",
-    "Tortilla Chips",
-    "Cheddar Cheese Sauce",
-    "Salsa & Sour Cream"
-   ],
-   "9": [
-    "Pizza Line",
-    "Lunch",
-    "Chicken Patty",
-    "On a Bun",
-    "Steamed Corn",
-    "Sun Chips"
-   ],
-   "10": [
-    "Pizza Line",
-    "Lunch",
-    "Mini Corndogs",
-    "French Fries",
-    "Baked Beans",
-    "Side Kick Juice"
-   ],
-   "11": [
-    "Sub Sandwich Line",
-    "Lunch",
-    "Spaghetti Meat Sauce",
-    "Pasta",
-    "Green Beans",
-    "Garlic Knot",
-    "Ice Cream"
-   ],
-   "12": [
-    "Sub Sandwich Line",
-    "Lunch",
-    "Flour Tortilla Shell",
-    "Chicken Fajita Meat & Veggies",
-    "Salsa & Sour Cream",
-    "Shredded Lettuce & Cheese"
-   ],
-   "13": [
-    "Sub Sandwich Line",
-    "Lunch",
-    "Sloppy Joe (BBQ)",
-    "On a Bun",
-    "Potato Wedges",
-    "Steamed Peas"
-   ],
-   "16": [
-    "Pizza Line",
-    "Lunch",
-    "Crispitos w/Cheese",
-    "Spanish Rice",
-    "Refried Beans",
-    "Salsa & Sour Cream"
-   ],
-   "17": [
-    "Pizza Line",
-    "Lunch",
-    "Cheeseburgers",
-    "On a Bun",
-    "Crispy French Fries"
-   ],
-   "18": [
-    "Pizza Line",
-    "Lunch",
-    "Hot Ham & Cheese",
-    "On a Croissant",
-    "Cheddar Broccoli Soup",
-    "Crackers"
-   ],
-   "19": [
-    "Lunch",
-    "Sliced Turkey w/ Gravy",
-    "Mashed Potatoes",
-    "Bread Stuffing/Cranberries",
-    "Dinner Roll/Butter",
-    "Dessert"
-   ],
-   "20": [
-    "Pizza Line",
-    "Lunch",
-    "Chicken Strips",
-    "Macaroni & Cheese",
-    "Steamed Peas"
-   ],
-   "23": [
-    "NO SCHOOL"
-   ],
-   "24": [
-    "NO SCHOOL"
-   ],
-   "25": [
-    "NO SCHOOL"
-   ],
-   "26": [
-    "NO SCHOOL"
-   ],
-   "27": [
-    "NO SCHOOL"
-   ],
-   "30": [
-    "Pizza Line",
-    "Lunch",
-    "Breaded Chicken Parmesan",
-    "Penne Pasta",
-    "Steamed Carrots",
-    "Mini Garlic Toast"
-   ]
-  }
- }
 }
