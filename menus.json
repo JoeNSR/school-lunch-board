@@ -409,78 +409,100 @@
     },
     "2026-12": {
       "1": [
+        "Pizza Line",
         "Lunch",
-        "Tator Tot Casserole",
-        "Steamed Corn",
-        "Bread & Butter"
+        "Philly Steak & Cheese",
+        "On a Sub Bun",
+        "Crispy French Fries",
+        "Steamed Peas"
       ],
       "2": [
+        "Sub Sandwich Line",
         "Lunch",
-        "Chicken Alfredo",
-        "Pasta",
-        "Garlic Knot"
+        "Chicken and Vegetable Potsticker Dumplings",
+        "Ramen Noodles",
+        "Stir Fry Vegetables"
       ],
       "3": [
-        "Lunch",
-        "Hot Dog",
-        "On a Bun",
-        "Baked Beans",
-        "Sun Chips"
-      ],
-      "4": [
-        "Lunch",
-        "Walking Tacos",
-        "Taco Meat",
-        "Shredded Lettuce/Cheese",
-        "Doritos",
-        "Salsa & Sour Cream"
-      ],
-      "7": [
-        "Lunch",
-        "Mandarin Orange Chicken",
-        "Fried Rice w/Vegetables",
-        "Egg Roll",
-        "Fortune Cookie"
-      ],
-      "8": [
+        "Sub Sandwich Line",
         "Lunch",
         "Mini Corndogs",
+        "Crispy French Fries",
         "Baked Beans",
-        "Side Kick Juices"
+        "Jonnypops"
       ],
-      "9": [
+      "4": [
+        "Sub Sandwich Line",
         "Lunch",
         "Meatballs with Gravy",
         "Mashed Potatoes",
         "Bread & Butter"
       ],
+      "7": [
+        "Pizza Line",
+        "Lunch",
+        "Yang's Orange Chicken",
+        "Fried Rice w/Vegetables",
+        "Egg Roll",
+        "Fortune Cookie"
+      ],
+      "8": [
+        "Pizza Line",
+        "Lunch",
+        "Lasagna",
+        "Steamed Green Beans",
+        "Garlic Knot"
+      ],
+      "9": [
+        "Pizza Line",
+        "Lunch",
+        "Chicken Nuggets",
+        "Mashed Potatoes",
+        "Steamed Corn",
+        "Bread & Butter"
+      ],
       "10": [
+        "Sub Sandwich Line",
         "Lunch",
-        "Mini Cheesy Italian Bread Pull Aparts",
-        "Steamed Peas",
-        "Marinara Sauce"
-      ],
-      "11": [
-        "Lunch",
-        "Turkey, Ham & Cheese",
-        "On a Sub Bun",
-        "Baked Chips",
-        "Scooby Doo Chocolate Graham Crackers"
-      ],
-      "14": [
-        "Lunch",
-        "Pancakes",
-        "Sausage Patty",
-        "Tri Tator Hashbrowns"
-      ],
-      "15": [
-        "Lunch",
-        "Quesadilla",
-        "Cheesy Rice",
-        "Refried Beans",
+        "Walking Tacos",
+        "Taco Meat",
+        "Doritos",
+        "Shredded Lettuce/Cheese",
         "Salsa & Sour Cream"
       ],
+      "11": [
+        "Sub Sandwich Line",
+        "Lunch",
+        "Breaded Dill Chicken Breast",
+        "On a Bun",
+        "Baked Beans",
+        "Sun Chips"
+      ],
+      "14": [
+        "Pizza Line",
+        "Lunch",
+        "Cheeseburgers",
+        "On a Bun",
+        "Crispy French Fries",
+        "Steamed Corn"
+      ],
+      "15": [
+        "Pizza Line",
+        "Lunch",
+        "Chicken Alfredo",
+        "Pasta",
+        "Steamed Broccoli",
+        "Garlic Knot"
+      ],
       "16": [
+        "Sub Sandwich Line",
+        "Lunch",
+        "Hotdog",
+        "On a Bun",
+        "Macaroni & Cheese",
+        "Steamed Peas"
+      ],
+      "17": [
         "Lunch",
         "Hot Sliced Ham",
         "Mashed Potatoes w/Gravy",
@@ -488,19 +510,16 @@
         "Dinner Roll & Butter",
         "Dessert"
       ],
-      "17": [
+      "18": [
+        "Sub Sandwich Line",
         "Lunch",
         "Sloppy Joe (BBQ)",
         "On a Bun",
-        "Smilie Potatoes"
-      ],
-      "18": [
-        "Lunch",
-        "Breaded Cheese Ravioli",
-        "Steamed Broccoli w/ Cheese Sauce",
-        "Marinara Sauce"
+        "Cheesy Potato Rounds",
+        "Baked Beans"
       ],
       "21": [
+        "Pizza Line",
         "Lunch",
         "Chicken Patty",
         "On a Bun",
@@ -508,8 +527,10 @@
         "Side Kick Holiday Juices"
       ],
       "22": [
+        "Pizza Line",
         "Lunch",
-        "Crispitos",
+        "Crispitos w/Cheese",
+        "Spanish Rice",
         "Tortilla Chips",
         "Refried Beans",
         "Salsa & Sour Cream"
