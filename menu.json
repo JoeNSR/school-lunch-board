@@ -212,109 +212,122 @@
     "2026-12-01": {
      "status": "OK",
      "items": [
-      "Tator Tot Casserole",
-      "Steamed Corn",
-      "Bread & Butter"
+      "Philly Steak & Cheese",
+      "On a Sub Bun",
+      "Crispy French Fries",
+      "Steamed Peas"
      ],
-     "alt": null
+     "alt": "Pizza Line"
     },
     "2026-12-02": {
      "status": "OK",
      "items": [
-      "Chicken Alfredo",
-      "Pasta",
-      "Garlic Knot"
+      "Chicken and Vegetable Potsticker Dumplings",
+      "Ramen Noodles",
+      "Stir Fry Vegetables"
      ],
-     "alt": null
+     "alt": "Sub Sandwich Line"
     },
     "2026-12-03": {
      "status": "OK",
      "items": [
-      "Hot Dog",
-      "On a Bun",
+      "Mini Corndogs",
+      "Crispy French Fries",
       "Baked Beans",
-      "Sun Chips"
+      "Jonnypops"
      ],
-     "alt": null
+     "alt": "Sub Sandwich Line"
     },
     "2026-12-04": {
-     "status": "OK",
-     "items": [
-      "Walking Tacos",
-      "Taco Meat",
-      "Shredded Lettuce/Cheese",
-      "Doritos",
-      "Salsa & Sour Cream"
-     ],
-     "alt": null
-    },
-    "2026-12-07": {
-     "status": "OK",
-     "items": [
-      "Mandarin Orange Chicken",
-      "Fried Rice w/Vegetables",
-      "Egg Roll",
-      "Fortune Cookie"
-     ],
-     "alt": null
-    },
-    "2026-12-08": {
-     "status": "OK",
-     "items": [
-      "Mini Corndogs",
-      "Baked Beans",
-      "Side Kick Juices"
-     ],
-     "alt": null
-    },
-    "2026-12-09": {
      "status": "OK",
      "items": [
       "Meatballs with Gravy",
       "Mashed Potatoes",
       "Bread & Butter"
      ],
-     "alt": null
+     "alt": "Sub Sandwich Line"
+    },
+    "2026-12-07": {
+     "status": "OK",
+     "items": [
+      "Yang's Orange Chicken",
+      "Fried Rice w/Vegetables",
+      "Egg Roll",
+      "Fortune Cookie"
+     ],
+     "alt": "Pizza Line"
+    },
+    "2026-12-08": {
+     "status": "OK",
+     "items": [
+      "Lasagna",
+      "Steamed Green Beans",
+      "Garlic Knot"
+     ],
+     "alt": "Pizza Line"
+    },
+    "2026-12-09": {
+     "status": "OK",
+     "items": [
+      "Chicken Nuggets",
+      "Mashed Potatoes",
+      "Steamed Corn",
+      "Bread & Butter"
+     ],
+     "alt": "Pizza Line"
     },
     "2026-12-10": {
      "status": "OK",
      "items": [
-      "Mini Cheesy Italian Bread Pull Aparts",
-      "Steamed Peas",
-      "Marinara Sauce"
+      "Walking Tacos",
+      "Taco Meat",
+      "Doritos",
+      "Shredded Lettuce/Cheese",
+      "Salsa & Sour Cream"
      ],
-     "alt": null
+     "alt": "Sub Sandwich Line"
     },
     "2026-12-11": {
      "status": "OK",
      "items": [
-      "Turkey, Ham & Cheese",
-      "On a Sub Bun",
-      "Baked Chips",
-      "Scooby Doo Chocolate Graham Crackers"
+      "Breaded Dill Chicken Breast",
+      "On a Bun",
+      "Baked Beans",
+      "Sun Chips"
      ],
-     "alt": null
+     "alt": "Sub Sandwich Line"
     },
     "2026-12-14": {
      "status": "OK",
      "items": [
-      "Pancakes",
-      "Sausage Patty",
-      "Tri Tator Hashbrowns"
+      "Cheeseburgers",
+      "On a Bun",
+      "Crispy French Fries",
+      "Steamed Corn"
      ],
-     "alt": null
+     "alt": "Pizza Line"
     },
     "2026-12-15": {
      "status": "OK",
      "items": [
-      "Quesadilla",
-      "Cheesy Rice",
-      "Refried Beans",
-      "Salsa & Sour Cream"
+      "Chicken Alfredo",
+      "Pasta",
+      "Steamed Broccoli",
+      "Garlic Knot"
      ],
-     "alt": null
+     "alt": "Pizza Line"
     },
     "2026-12-16": {
+     "status": "OK",
+     "items": [
+      "Hotdog",
+      "On a Bun",
+      "Macaroni & Cheese",
+      "Steamed Peas"
+     ],
+     "alt": "Sub Sandwich Line"
+    },
+    "2026-12-17": {
      "status": "OK",
      "items": [
       "Hot Sliced Ham",
@@ -325,23 +338,15 @@
      ],
      "alt": null
     },
-    "2026-12-17": {
+    "2026-12-18": {
      "status": "OK",
      "items": [
       "Sloppy Joe (BBQ)",
       "On a Bun",
-      "Smilie Potatoes"
+      "Cheesy Potato Rounds",
+      "Baked Beans"
      ],
-     "alt": null
-    },
-    "2026-12-18": {
-     "status": "OK",
-     "items": [
-      "Breaded Cheese Ravioli",
-      "Steamed Broccoli w/ Cheese Sauce",
-      "Marinara Sauce"
-     ],
-     "alt": null
+     "alt": "Sub Sandwich Line"
     },
     "2026-12-21": {
      "status": "OK",
@@ -351,17 +356,18 @@
       "Assorted Chips",
       "Side Kick Holiday Juices"
      ],
-     "alt": null
+     "alt": "Pizza Line"
     },
     "2026-12-22": {
      "status": "OK",
      "items": [
-      "Crispitos",
+      "Crispitos w/Cheese",
+      "Spanish Rice",
       "Tortilla Chips",
       "Refried Beans",
       "Salsa & Sour Cream"
      ],
-     "alt": null
+     "alt": "Pizza Line"
     },
     "2026-12-23": {
      "status": "OK",

@@ -12,9 +12,11 @@ UID:2026-12-01-highschool@school-lunch-board
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:Tator Tot Casserole\, Steamed Corn\, Bread & Butter
-DESCRIPTION:Tator Tot Casserole\nSteamed Corn\nBread & Butter\n\nFrom the s
- chool's published menu\; subject to change.
+SUMMARY:Philly Steak & Cheese\, On a Sub Bun\, Crispy French Fries\, Steame
+ d Peas
+DESCRIPTION:Philly Steak & Cheese\nOn a Sub Bun\nCrispy French Fries\nSteam
+ ed Peas\n\nAlso offered: Pizza Line\n\nFrom the school's published menu\; 
+ subject to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -22,9 +24,11 @@ UID:2026-12-02-highschool@school-lunch-board
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:Chicken Alfredo\, Pasta\, Garlic Knot
-DESCRIPTION:Chicken Alfredo\nPasta\nGarlic Knot\n\nFrom the school's publis
- hed menu\; subject to change.
+SUMMARY:Chicken and Vegetable Potsticker Dumplings\, Ramen Noodles\, Stir F
+ ry Vegetables
+DESCRIPTION:Chicken and Vegetable Potsticker Dumplings\nRamen Noodles\nStir
+  Fry Vegetables\n\nAlso offered: Sub Sandwich Line\n\nFrom the school's pu
+ blished menu\; subject to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -32,9 +36,10 @@ UID:2026-12-03-highschool@school-lunch-board
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:Hot Dog\, On a Bun\, Baked Beans\, Sun Chips
-DESCRIPTION:Hot Dog\nOn a Bun\nBaked Beans\nSun Chips\n\nFrom the school's 
- published menu\; subject to change.
+SUMMARY:Mini Corndogs\, Crispy French Fries\, Baked Beans\, Jonnypops
+DESCRIPTION:Mini Corndogs\nCrispy French Fries\nBaked Beans\nJonnypops\n\nA
+ lso offered: Sub Sandwich Line\n\nFrom the school's published menu\; subje
+ ct to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -42,10 +47,10 @@ UID:2026-12-04-highschool@school-lunch-board
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:Walking Tacos\, Taco Meat\, Shredded Lettuce/Cheese\, Doritos\, Sal
- sa & Sour Cream
-DESCRIPTION:Walking Tacos\nTaco Meat\nShredded Lettuce/Cheese\nDoritos\nSal
- sa & Sour Cream\n\nFrom the school's published menu\; subject to change.
+SUMMARY:Meatballs with Gravy\, Mashed Potatoes\, Bread & Butter
+DESCRIPTION:Meatballs with Gravy\nMashed Potatoes\nBread & Butter\n\nAlso o
+ ffered: Sub Sandwich Line\n\nFrom the school's published menu\; subject to
+  change.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -53,10 +58,11 @@ UID:2026-12-07-highschool@school-lunch-board
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Mandarin Orange Chicken\, Fried Rice w/Vegetables\, Egg Roll\, Fort
- une Cookie
-DESCRIPTION:Mandarin Orange Chicken\nFried Rice w/Vegetables\nEgg Roll\nFor
- tune Cookie\n\nFrom the school's published menu\; subject to change.
+SUMMARY:Yang's Orange Chicken\, Fried Rice w/Vegetables\, Egg Roll\, Fortun
+ e Cookie
+DESCRIPTION:Yang's Orange Chicken\nFried Rice w/Vegetables\nEgg Roll\nFortu
+ ne Cookie\n\nAlso offered: Pizza Line\n\nFrom the school's published menu\
+ ; subject to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -64,9 +70,9 @@ UID:2026-12-08-highschool@school-lunch-board
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Mini Corndogs\, Baked Beans\, Side Kick Juices
-DESCRIPTION:Mini Corndogs\nBaked Beans\nSide Kick Juices\n\nFrom the school
- 's published menu\; subject to change.
+SUMMARY:Lasagna\, Steamed Green Beans\, Garlic Knot
+DESCRIPTION:Lasagna\nSteamed Green Beans\nGarlic Knot\n\nAlso offered: Pizz
+ a Line\n\nFrom the school's published menu\; subject to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -74,9 +80,10 @@ UID:2026-12-09-highschool@school-lunch-board
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:Meatballs with Gravy\, Mashed Potatoes\, Bread & Butter
-DESCRIPTION:Meatballs with Gravy\nMashed Potatoes\nBread & Butter\n\nFrom t
- he school's published menu\; subject to change.
+SUMMARY:Chicken Nuggets\, Mashed Potatoes\, Steamed Corn\, Bread & Butter
+DESCRIPTION:Chicken Nuggets\nMashed Potatoes\nSteamed Corn\nBread & Butter\
+ n\nAlso offered: Pizza Line\n\nFrom the school's published menu\; subject 
+ to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -84,10 +91,11 @@ UID:2026-12-10-highschool@school-lunch-board
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Mini Cheesy Italian Bread Pull Aparts\, Steamed Peas\, Marinara Sau
- ce
-DESCRIPTION:Mini Cheesy Italian Bread Pull Aparts\nSteamed Peas\nMarinara S
- auce\n\nFrom the school's published menu\; subject to change.
+SUMMARY:Walking Tacos\, Taco Meat\, Doritos\, Shredded Lettuce/Cheese\, Sal
+ sa & Sour Cream
+DESCRIPTION:Walking Tacos\nTaco Meat\nDoritos\nShredded Lettuce/Cheese\nSal
+ sa & Sour Cream\n\nAlso offered: Sub Sandwich Line\n\nFrom the school's pu
+ blished menu\; subject to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -95,11 +103,10 @@ UID:2026-12-11-highschool@school-lunch-board
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:Turkey\, Ham & Cheese\, On a Sub Bun\, Baked Chips\, Scooby Doo Cho
- colate Graham Crackers
-DESCRIPTION:Turkey\, Ham & Cheese\nOn a Sub Bun\nBaked Chips\nScooby Doo Ch
- ocolate Graham Crackers\n\nFrom the school's published menu\; subject to c
- hange.
+SUMMARY:Breaded Dill Chicken Breast\, On a Bun\, Baked Beans\, Sun Chips
+DESCRIPTION:Breaded Dill Chicken Breast\nOn a Bun\nBaked Beans\nSun Chips\n
+ \nAlso offered: Sub Sandwich Line\n\nFrom the school's published menu\; su
+ bject to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -107,9 +114,10 @@ UID:2026-12-14-highschool@school-lunch-board
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:Pancakes\, Sausage Patty\, Tri Tator Hashbrowns
-DESCRIPTION:Pancakes\nSausage Patty\nTri Tator Hashbrowns\n\nFrom the schoo
- l's published menu\; subject to change.
+SUMMARY:Cheeseburgers\, On a Bun\, Crispy French Fries\, Steamed Corn
+DESCRIPTION:Cheeseburgers\nOn a Bun\nCrispy French Fries\nSteamed Corn\n\nA
+ lso offered: Pizza Line\n\nFrom the school's published menu\; subject to c
+ hange.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -117,9 +125,10 @@ UID:2026-12-15-highschool@school-lunch-board
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Quesadilla\, Cheesy Rice\, Refried Beans\, Salsa & Sour Cream
-DESCRIPTION:Quesadilla\nCheesy Rice\nRefried Beans\nSalsa & Sour Cream\n\nF
- rom the school's published menu\; subject to change.
+SUMMARY:Chicken Alfredo\, Pasta\, Steamed Broccoli\, Garlic Knot
+DESCRIPTION:Chicken Alfredo\nPasta\nSteamed Broccoli\nGarlic Knot\n\nAlso o
+ ffered: Pizza Line\n\nFrom the school's published menu\; subject to change
+ .
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -127,6 +136,17 @@ UID:2026-12-16-highschool@school-lunch-board
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
+SUMMARY:Hotdog\, On a Bun\, Macaroni & Cheese\, Steamed Peas
+DESCRIPTION:Hotdog\nOn a Bun\nMacaroni & Cheese\nSteamed Peas\n\nAlso offer
+ ed: Sub Sandwich Line\n\nFrom the school's published menu\; subject to cha
+ nge.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-highschool@school-lunch-board
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
 SUMMARY:Hot Sliced Ham\, Mashed Potatoes w/Gravy\, California Blend w/Chees
  e\, Dinner Roll & Butter\, Dessert
 DESCRIPTION:Hot Sliced Ham\nMashed Potatoes w/Gravy\nCalifornia Blend w/Che
@@ -135,24 +155,14 @@ DESCRIPTION:Hot Sliced Ham\nMashed Potatoes w/Gravy\nCalifornia Blend w/Che
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-17-highschool@school-lunch-board
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Sloppy Joe (BBQ)\, On a Bun\, Smilie Potatoes
-DESCRIPTION:Sloppy Joe (BBQ)\nOn a Bun\nSmilie Potatoes\n\nFrom the school'
- s published menu\; subject to change.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-highschool@school-lunch-board
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Breaded Cheese Ravioli\, Steamed Broccoli w/ Cheese Sauce\, Marinar
- a Sauce
-DESCRIPTION:Breaded Cheese Ravioli\nSteamed Broccoli w/ Cheese Sauce\nMarin
- ara Sauce\n\nFrom the school's published menu\; subject to change.
+SUMMARY:Sloppy Joe (BBQ)\, On a Bun\, Cheesy Potato Rounds\, Baked Beans
+DESCRIPTION:Sloppy Joe (BBQ)\nOn a Bun\nCheesy Potato Rounds\nBaked Beans\n
+ \nAlso offered: Sub Sandwich Line\n\nFrom the school's published menu\; su
+ bject to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -163,7 +173,8 @@ DTEND;VALUE=DATE:20261222
 SUMMARY:Chicken Patty\, On a Bun\, Assorted Chips\, Side Kick Holiday Juice
  s
 DESCRIPTION:Chicken Patty\nOn a Bun\nAssorted Chips\nSide Kick Holiday Juic
- es\n\nFrom the school's published menu\; subject to change.
+ es\n\nAlso offered: Pizza Line\n\nFrom the school's published menu\; subje
+ ct to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -171,9 +182,11 @@ UID:2026-12-22-highschool@school-lunch-board
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:Crispitos\, Tortilla Chips\, Refried Beans\, Salsa & Sour Cream
-DESCRIPTION:Crispitos\nTortilla Chips\nRefried Beans\nSalsa & Sour Cream\n\
- nFrom the school's published menu\; subject to change.
+SUMMARY:Crispitos w/Cheese\, Spanish Rice\, Tortilla Chips\, Refried Beans\
+ , Salsa & Sour Cream
+DESCRIPTION:Crispitos w/Cheese\nSpanish Rice\nTortilla Chips\nRefried Beans
+ \nSalsa & Sour Cream\n\nAlso offered: Pizza Line\n\nFrom the school's publ
+ ished menu\; subject to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
